@@ -1,0 +1,542 @@
+{
+  "title": "中国·湘潭",
+  "timeline": "timeline_opus55_25fps_38shots.json",
+  "font_path": "fonts/KingHwaOldSong.ttf",
+  "audio_path": "audio/reference-score.m4a",
+  "title_font_size": 96,
+  "title_y": 252,
+  "ending_font_size": 86,
+  "ending_copy": [
+    "千载莲城",
+    "湘超加冕",
+    "中国·湘潭"
+  ],
+  "ending_switch_1": 433,
+  "ending_switch_2": 476,
+  "scenes": [
+    {
+      "scene_id": "scene01",
+      "title": "中国·湘潭",
+      "polarity": "ink",
+      "image": "images/scene01.png",
+      "video": "videos/scene01.mp4",
+      "source_offset_seconds": 0.2,
+      "closing_offset_seconds": 0.5,
+      "video_zoom": 1.0,
+      "anchor": [
+        0.5,
+        0.54
+      ]
+    },
+    {
+      "scene_id": "scene02",
+      "title": "毛氏红烧肉",
+      "polarity": "ivory",
+      "image": "images/scene02.png",
+      "video": "videos/scene02.mp4",
+      "source_offset_seconds": 1.6,
+      "closing_offset_seconds": 0.0,
+      "video_zoom": 1.0,
+      "anchor": [
+        0.5,
+        0.54
+      ]
+    },
+    {
+      "scene_id": "scene03",
+      "title": "湘超冠军杯",
+      "polarity": "ivory",
+      "image": "images/scene03.png",
+      "video": "videos/scene03.mp4",
+      "source_offset_seconds": 0.75,
+      "closing_offset_seconds": 0.0,
+      "video_zoom": 1.0,
+      "anchor": [
+        0.5,
+        0.54
+      ]
+    },
+    {
+      "scene_id": "scene04",
+      "title": "湘潭寸三莲",
+      "polarity": "ivory",
+      "image": "images/scene04.png",
+      "video": "videos/scene04.mp4",
+      "source_offset_seconds": 0.0,
+      "closing_offset_seconds": 0.0,
+      "video_zoom": 1.0,
+      "anchor": [
+        0.5,
+        0.54
+      ]
+    },
+    {
+      "scene_id": "scene05",
+      "title": "昭山晴岚",
+      "polarity": "ink",
+      "image": "images/scene05.png",
+      "video": "videos/scene05.mp4",
+      "source_offset_seconds": 0.0,
+      "closing_offset_seconds": 0.0,
+      "video_zoom": 1.0,
+      "anchor": [
+        0.5,
+        0.54
+      ]
+    },
+    {
+      "scene_id": "scene06",
+      "title": "龙牌酱油",
+      "polarity": "ivory",
+      "image": "images/scene06.png",
+      "video": "videos/scene06.mp4",
+      "source_offset_seconds": 0.0,
+      "closing_offset_seconds": 0.0,
+      "video_zoom": 1.0,
+      "anchor": [
+        0.5,
+        0.54
+      ]
+    },
+    {
+      "scene_id": "scene07",
+      "title": "湘潭纸影戏",
+      "polarity": "ivory",
+      "image": "images/scene07.png",
+      "video": "videos/scene07.mp4",
+      "source_offset_seconds": 0.0,
+      "closing_offset_seconds": 0.0,
+      "video_zoom": 1.0,
+      "anchor": [
+        0.5,
+        0.54
+      ]
+    },
+    {
+      "scene_id": "scene08",
+      "title": "石鼓油纸伞",
+      "polarity": "ivory",
+      "image": "images/scene08.png",
+      "video": "videos/scene08.mp4",
+      "source_offset_seconds": 0.0,
+      "closing_offset_seconds": 0.0,
+      "video_zoom": 1.0,
+      "anchor": [
+        0.5,
+        0.54
+      ]
+    },
+    {
+      "scene_id": "scene09",
+      "title": "花石荷叶",
+      "polarity": "ivory",
+      "image": "images/scene09.png",
+      "video": "videos/scene09.mp4",
+      "source_offset_seconds": 0.0,
+      "closing_offset_seconds": 0.0,
+      "video_zoom": 1.0,
+      "anchor": [
+        0.5,
+        0.54
+      ]
+    },
+    {
+      "scene_id": "scene10",
+      "title": "东山书院",
+      "polarity": "ivory",
+      "image": "images/scene10.png",
+      "video": "videos/scene10.mp4",
+      "source_offset_seconds": 0.0,
+      "closing_offset_seconds": 0.0,
+      "video_zoom": 1.0,
+      "anchor": [
+        0.5,
+        0.54
+      ]
+    },
+    {
+      "scene_id": "scene11",
+      "title": "湘钢钢卷",
+      "polarity": "ivory",
+      "image": "images/scene11.png",
+      "video": "videos/scene11.mp4",
+      "source_offset_seconds": 0.0,
+      "closing_offset_seconds": 0.0,
+      "video_zoom": 1.0,
+      "anchor": [
+        0.5,
+        0.54
+      ]
+    },
+    {
+      "scene_id": "scene12",
+      "title": "韶峰云雾茶",
+      "polarity": "ivory",
+      "image": "images/scene12.png",
+      "video": "videos/scene12.mp4",
+      "source_offset_seconds": 0.0,
+      "closing_offset_seconds": 0.0,
+      "video_zoom": 1.0,
+      "anchor": [
+        0.5,
+        0.54
+      ]
+    },
+    {
+      "scene_id": "scene13",
+      "title": "盘龙杜鹃",
+      "polarity": "ivory",
+      "image": "images/scene13.png",
+      "video": "videos/scene13.mp4",
+      "source_offset_seconds": 0.0,
+      "closing_offset_seconds": 0.0,
+      "video_zoom": 1.0,
+      "anchor": [
+        0.5,
+        0.54
+      ]
+    },
+    {
+      "scene_id": "scene14",
+      "title": "韶山青瓦",
+      "polarity": "ivory",
+      "image": "images/scene14.png",
+      "video": "videos/scene14.mp4",
+      "source_offset_seconds": 0.0,
+      "closing_offset_seconds": 0.0,
+      "video_zoom": 1.0,
+      "anchor": [
+        0.5,
+        0.54
+      ]
+    },
+    {
+      "scene_id": "scene15",
+      "title": "青山唢呐",
+      "polarity": "ivory",
+      "image": "images/scene15.png",
+      "video": "videos/scene15.mp4",
+      "source_offset_seconds": 0.0,
+      "closing_offset_seconds": 0.0,
+      "video_zoom": 1.0,
+      "anchor": [
+        0.5,
+        0.54
+      ]
+    },
+    {
+      "scene_id": "scene16",
+      "title": "花石鲜藕",
+      "polarity": "ink",
+      "image": "images/scene16.png",
+      "video": "videos/scene16.mp4",
+      "source_offset_seconds": 0.0,
+      "closing_offset_seconds": 0.0,
+      "video_zoom": 1.0,
+      "anchor": [
+        0.5,
+        0.54
+      ]
+    },
+    {
+      "scene_id": "scene17",
+      "title": "青山桥皮蛋",
+      "polarity": "ivory",
+      "image": "images/scene17.png",
+      "video": "videos/scene17.mp4",
+      "source_offset_seconds": 0.0,
+      "closing_offset_seconds": 0.0,
+      "video_zoom": 1.0,
+      "anchor": [
+        0.5,
+        0.54
+      ]
+    },
+    {
+      "scene_id": "scene18",
+      "title": "湘乡烘糕",
+      "polarity": "ink",
+      "image": "images/scene18.png",
+      "video": "videos/scene18.mp4",
+      "source_offset_seconds": 0.0,
+      "closing_offset_seconds": 0.0,
+      "video_zoom": 1.0,
+      "anchor": [
+        0.5,
+        0.54
+      ]
+    },
+    {
+      "scene_id": "scene19",
+      "title": "湘潭剁椒",
+      "polarity": "ivory",
+      "image": "images/scene19.png",
+      "video": "videos/scene19.mp4",
+      "source_offset_seconds": 0.0,
+      "closing_offset_seconds": 0.0,
+      "video_zoom": 1.0,
+      "anchor": [
+        0.5,
+        0.54
+      ]
+    },
+    {
+      "scene_id": "scene20",
+      "title": "湘潭刮凉粉",
+      "polarity": "ink",
+      "image": "images/scene20.png",
+      "video": "videos/scene20.mp4",
+      "source_offset_seconds": 0.0,
+      "closing_offset_seconds": 0.0,
+      "video_zoom": 1.0,
+      "anchor": [
+        0.5,
+        0.54
+      ]
+    },
+    {
+      "scene_id": "scene21",
+      "title": "湘江大桥",
+      "polarity": "ink",
+      "image": "images/scene21.png",
+      "video": "videos/scene21.mp4",
+      "source_offset_seconds": 0.0,
+      "closing_offset_seconds": 0.0,
+      "video_zoom": 1.0,
+      "anchor": [
+        0.5,
+        0.54
+      ]
+    },
+    {
+      "scene_id": "scene22",
+      "title": "莲城荷花",
+      "polarity": "ink",
+      "image": "images/scene22.png",
+      "video": "videos/scene22.mp4",
+      "source_offset_seconds": 0.0,
+      "closing_offset_seconds": 0.0,
+      "video_zoom": 1.0,
+      "anchor": [
+        0.5,
+        0.54
+      ]
+    },
+    {
+      "scene_id": "scene23",
+      "title": "湘莲莲蓬",
+      "polarity": "ivory",
+      "image": "images/scene23.png",
+      "video": "videos/scene23.mp4",
+      "source_offset_seconds": 0.0,
+      "closing_offset_seconds": 0.0,
+      "video_zoom": 1.0,
+      "anchor": [
+        0.5,
+        0.54
+      ]
+    },
+    {
+      "scene_id": "scene24",
+      "title": "湘潭紫油姜",
+      "polarity": "ink",
+      "image": "images/scene24.png",
+      "video": "videos/scene24.mp4",
+      "source_offset_seconds": 0.0,
+      "closing_offset_seconds": 0.0,
+      "video_zoom": 1.0,
+      "anchor": [
+        0.5,
+        0.54
+      ]
+    },
+    {
+      "scene_id": "scene25",
+      "title": "白石宣纸",
+      "polarity": "ink",
+      "image": "images/scene25.png",
+      "video": "videos/scene25.mp4",
+      "source_offset_seconds": 0.0,
+      "closing_offset_seconds": 0.0,
+      "video_zoom": 1.0,
+      "anchor": [
+        0.5,
+        0.54
+      ]
+    },
+    {
+      "scene_id": "scene26",
+      "title": "白石篆刻",
+      "polarity": "ivory",
+      "image": "images/scene26.png",
+      "video": "videos/scene26.mp4",
+      "source_offset_seconds": 0.0,
+      "closing_offset_seconds": 0.0,
+      "video_zoom": 1.0,
+      "anchor": [
+        0.5,
+        0.54
+      ]
+    },
+    {
+      "scene_id": "scene27",
+      "title": "万楼飞檐",
+      "polarity": "ink",
+      "image": "images/scene27.png",
+      "video": "videos/scene27.mp4",
+      "source_offset_seconds": 0.0,
+      "closing_offset_seconds": 0.0,
+      "video_zoom": 1.0,
+      "anchor": [
+        0.5,
+        0.54
+      ]
+    },
+    {
+      "scene_id": "scene28",
+      "title": "水煮活鱼",
+      "polarity": "ivory",
+      "image": "images/scene28.png",
+      "video": "videos/scene28.mp4",
+      "source_offset_seconds": 0.0,
+      "closing_offset_seconds": 0.0,
+      "video_zoom": 1.0,
+      "anchor": [
+        0.5,
+        0.54
+      ]
+    },
+    {
+      "scene_id": "scene29",
+      "title": "湘大三拱门",
+      "polarity": "ink",
+      "image": "images/scene29.png",
+      "video": "videos/scene29.mp4",
+      "source_offset_seconds": 0.0,
+      "closing_offset_seconds": 0.0,
+      "video_zoom": 1.0,
+      "anchor": [
+        0.5,
+        0.54
+      ]
+    },
+    {
+      "scene_id": "scene30",
+      "title": "湘潭文庙",
+      "polarity": "ivory",
+      "image": "images/scene30.png",
+      "video": "videos/scene30.mp4",
+      "source_offset_seconds": 0.0,
+      "closing_offset_seconds": 0.0,
+      "video_zoom": 1.0,
+      "anchor": [
+        0.5,
+        0.54
+      ]
+    },
+    {
+      "scene_id": "scene31",
+      "title": "湘电电机",
+      "polarity": "ink",
+      "image": "images/scene31.png",
+      "video": "videos/scene31.mp4",
+      "source_offset_seconds": 0.0,
+      "closing_offset_seconds": 0.0,
+      "video_zoom": 1.0,
+      "anchor": [
+        0.5,
+        0.54
+      ]
+    },
+    {
+      "scene_id": "scene32",
+      "title": "湘潭眼",
+      "polarity": "ink",
+      "image": "images/scene32.png",
+      "video": "videos/scene32.mp4",
+      "source_offset_seconds": 0.0,
+      "closing_offset_seconds": 0.0,
+      "video_zoom": 1.0,
+      "anchor": [
+        0.5,
+        0.54
+      ]
+    },
+    {
+      "scene_id": "scene33",
+      "title": "传统竹编",
+      "polarity": "ivory",
+      "image": "images/scene33.png",
+      "video": "videos/scene33.mp4",
+      "source_offset_seconds": 0.0,
+      "closing_offset_seconds": 0.0,
+      "video_zoom": 1.0,
+      "anchor": [
+        0.5,
+        0.54
+      ]
+    },
+    {
+      "scene_id": "scene34",
+      "title": "湘潭脑髓卷",
+      "polarity": "ink",
+      "image": "images/scene34.png",
+      "video": "videos/scene34.mp4",
+      "source_offset_seconds": 0.0,
+      "closing_offset_seconds": 0.0,
+      "video_zoom": 1.0,
+      "anchor": [
+        0.5,
+        0.54
+      ]
+    },
+    {
+      "scene_id": "scene35",
+      "title": "湘潭灯芯糕",
+      "polarity": "ink",
+      "image": "images/scene35.png",
+      "video": "videos/scene35.mp4",
+      "source_offset_seconds": 0.0,
+      "closing_offset_seconds": 0.0,
+      "video_zoom": 1.0,
+      "anchor": [
+        0.5,
+        0.54
+      ]
+    },
+    {
+      "scene_id": "scene36",
+      "title": "花石豆腐",
+      "polarity": "ivory",
+      "image": "images/scene36.png",
+      "video": "videos/scene36.mp4",
+      "source_offset_seconds": 0.0,
+      "closing_offset_seconds": 0.0,
+      "video_zoom": 1.0,
+      "anchor": [
+        0.5,
+        0.54
+      ]
+    },
+    {
+      "scene_id": "scene37",
+      "title": "窑湾灯笼",
+      "polarity": "ivory",
+      "image": "images/scene37.png",
+      "video": "videos/scene37.mp4",
+      "source_offset_seconds": 0.0,
+      "closing_offset_seconds": 0.0,
+      "video_zoom": 1.0,
+      "anchor": [
+        0.5,
+        0.54
+      ]
+    }
+  ],
+  "title_tracking": 0.28,
+  "ending_tracking": 0.28,
+  "pipeline": "opus55_bookend",
+  "subtitle_mode": "city_card",
+  "typography_style": "editorial",
+  "fallback_font_path": "fonts/LXGWWenKai-Medium.ttf"
+}

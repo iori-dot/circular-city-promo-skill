@@ -1,0 +1,51 @@
+{
+  "title": "中国·示范城",
+  "pipeline": "claude56_progressive",
+  "timeline": "timeline_claude56_24fps_36shots.json",
+  "font_path": "fonts/KingHwaOldSong.ttf",
+  "fallback_font_path": "fonts/LXGWWenKai-Medium.ttf",
+  "audio_path": "audio/reference_score_24fps.m4a",
+  "subtitle_mode": "progressive",
+  "typography_style": "editorial",
+  "progressive_copy": [
+    "山水洲城",
+    "烟火奔涌",
+    "不止一面",
+    "中国·示范城"
+  ],
+  "slot_order": [
+    "scene01",
+    "scene03",
+    "scene04",
+    "scene02",
+    "scene05"
+  ],
+  "scenes": [
+    {
+      "scene_id": "scene01",
+      "title": "古城满月",
+      "polarity": "ivory",
+      "image": "images/scene01.png",
+      "video": "videos/scene01.mp4",
+      "source_offset_seconds": 0.0,
+      "anchor": [0.5, 0.54]
+    },
+    {
+      "scene_id": "scene02",
+      "title": "非遗剪纸",
+      "polarity": "ink",
+      "image": "images/scene02.png",
+      "anchor": [0.5, 0.54]
+    },
+    {
+      "scene_id": "scene03",
+      "title": "古窑拉坯",
+      "polarity": "ink",
+      "image": "images/scene03.png",
+      "video": "videos/scene03.mp4",
+      "source_offset_seconds": 0.0,
+      "anchor": [0.5, 0.54]
+    }
+  ],
+  "_note": "Populate scenes scene01 through scene36 (36 distinct shots; optional slot_order remaps shot slots cleanly without renaming files)."
+}

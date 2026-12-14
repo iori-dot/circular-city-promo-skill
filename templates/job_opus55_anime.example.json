@@ -1,0 +1,53 @@
+{
+  "title": "中国·示范城",
+  "pipeline": "opus55_bookend",
+  "timeline": "timeline_opus55_25fps_38shots.json",
+  "animations_manifest": "animations/manifest.json",
+  "font_path": "fonts/MaShanZheng-Regular.ttf",
+  "fallback_font_path": "fonts/LXGWWenKai-Medium.ttf",
+  "audio_path": "audio/reference-score.m4a",
+  "subtitle_mode": "city_card",
+  "typography_style": "anime",
+  "title_font_size": 110,
+  "title_y": 235,
+  "title_tracking": 0.24,
+  "ending_font_size": 104,
+  "ending_tracking": 0.26,
+  "ending_copy": [
+    "千年山水",
+    "青春锋芒",
+    "中国·示范城"
+  ],
+  "ending_switch_1": 433,
+  "ending_switch_2": 476,
+  "scenes": [
+    {
+      "scene_id": "scene01",
+      "title": "中国·示范城",
+      "polarity": "ivory",
+      "image": "images/scene01.png",
+      "video": "videos/scene01.mp4",
+      "source_offset_seconds": 0.0,
+      "anchor": [0.5, 0.54]
+    },
+    {
+      "scene_id": "scene02",
+      "title": "招牌名菜",
+      "polarity": "ivory",
+      "image": "images/scene02.png",
+      "video": "videos/scene02.mp4",
+      "source_offset_seconds": 0.0,
+      "anchor": [0.5, 0.54]
+    },
+    {
+      "scene_id": "scene03",
+      "title": "城市热潮地标",
+      "polarity": "ivory",
+      "image": "images/scene03.png",
+      "video": "videos/scene03.mp4",
+      "source_offset_seconds": 0.0,
+      "anchor": [0.5, 0.54]
+    }
+  ],
+  "_note": "Populate scenes scene01 through scene37 (37 unique scenes). Shot 38 automatically rises scene01 from below with the 3-beat ending_copy."
+}

@@ -1,0 +1,23 @@
+{
+  "project": "中国·示范城",
+  "width": 1920,
+  "height": 1080,
+  "fps": 25,
+  "frame_duration_ms": 40,
+  "timeline": "../timeline_opus55_25fps_38shots.json",
+  "notes": "Paths are relative to this manifest.json directory. Each shot's png_files must match the exact frame count in the timeline; each PNG frame is consumed exactly once at 1.0x scale to preserve original motion and y=54% horizon geometry.",
+  "shots": [
+    {
+      "shot": 1,
+      "scene_id": "scene01",
+      "start_frame": 0,
+      "end_frame": 32,
+      "frames": 32,
+      "title": "城市封面",
+      "png_files": [
+        "frames/scene01/0000.png",
+        "frames/scene01/0001.png"
+      ]
+    }
+  ]
+}
